@@ -1,5 +1,3 @@
 # EZTools Wiki
 
-Pick Your Topic:
-
-Obsidian Pickaxe
+Wiki Is COMING SOON
